@@ -1,10 +1,11 @@
 LABORATORIO 4 - Programacion Orientada a Objetos y Estructuras de Datos
+Estudiante: Carlos Perla
 
 Repositorio GitHub:
-https://github.com/USUARIO/Laboratorio4
+https://github.com/CarlosPerla2020/Laboratorio4
 
 Tablero GitHub Projects:
-https://github.com/users/USUARIO/projects/NUMERO
+https://github.com/users/CarlosPerla2020/projects/1
 
 Video de demostracion (OneDrive):
-https://onedrive.live.com/ENLACE_DEL_VIDEO
+https://ufgedu-my.sharepoint.com/:v:/r/personal/ei_carlosperla_ufg_edu_sv/_layouts/15/stream.aspx?id=%2Fpersonal%2Fei_carlosperla_ufg_edu_sv%2FDocuments%2FGrabaci%C3%B3n%202026-11-29%20230411.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&share=cQqc9PuFDaZzQqlEmnsDd9kEEgUCe_iz-eAhyvzztVDf5Z7ASA
